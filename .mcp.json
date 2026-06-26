@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "figma-mcp-go": {
+      "type": "stdio",
+      "command": "C:\\Program Files\\nodejs\\npx.cmd",
+      "args": ["-y", "@vkhanhqui/figma-mcp-go@latest"],
+      "env": {
+        "PATH": "C:\\Program Files\\nodejs;C:\\Windows\\System32;C:\\Windows"
+      }
+    }
+  }
+}
